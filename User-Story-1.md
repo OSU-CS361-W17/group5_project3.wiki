@@ -15,4 +15,4 @@ As a user, I would like different ship types, to increase experience variation f
 
 2) Verify that the new ships sink when fired upon. Test: fire at both ships. This will confirm that both ships can be sunk in a single hit. The test will fail if either ship doesn't sink when hit. 
 
-3) All placement tests assumed to work, as proven in previous sprints.
+3) Verify all ships can be placed. Test: Place all ships on the board. This will confirm that all ship types can be placed, that the game is ready to be played and that the place function works for every ship. The test will fail if a certain ship type doesn’t place on the board.
