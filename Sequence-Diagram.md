@@ -1,3 +1,1 @@
-`<html>
-<img src = "Diagrams/Sequence diagram.jpg" />
-</html>`
+![](http://i.imgur.com/5P54ZWP.jpg)
